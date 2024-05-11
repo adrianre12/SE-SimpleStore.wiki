@@ -37,7 +37,7 @@ Copy the folders Data and Textures from "Simple Store Prefab" to your mod folder
 
 ![image](https://github.com/adrianre12/SE-SimpleStore/assets/20552436/39fee04d-02a9-41ac-a068-24c94ce5ae4a)
 
-Open the folder Data\Prefabs and you should see the prefab file 1 block.sbc
+Open the folder Data\Prefabs and you should see the prefab file Ablock.sbc
 
 You now need to find your exported prefab, click on the Windows search box and enter %APPDATA%\SpaceEngineers\Export 
 
@@ -45,36 +45,36 @@ A second Explorer window opens and you will see your prefabs .sbc file. Copy thi
 
 Open your .sbc file, I recommend using [Notepad++](https://notepad-plus-plus.org/) but regular Notepad will do. Look for the line
 
-```<Id Type="MyObjectBuilder_PrefabDefinition" Subtype="1 block" />```
+```<Id Type="MyObjectBuilder_PrefabDefinition" Subtype="Ablock" />```
 
-Make note of the exact Subtype of your prefab, in my case it is "1 block"
+Make note of the exact Subtype of your prefab, in my case, it is Ablock
 
 You now need to update the component definition. Go to the Data folder and open Blueprints.sbc
 
 Change the lines
 
-```<SubtypeId>1 block</SubtypeId>```
+```<SubtypeId>Ablock</SubtypeId>```
 
 and
 
-```<Result Amount="1" TypeId="Component" SubtypeId="1 block" />```
+```<Result Amount="1" TypeId="Component" SubtypeId="Ablock" />```
 
-from "1 block" to your Subtype.
+from Ablock to your Subtype.
 
 Open Components.sbc
 
 Change the line
 
-```<SubtypeId>1 Block</SubtypeId>```
+```<SubtypeId>Ablock</SubtypeId>```
 
-from 1 block to your Subtype.
+from Ablock to your Subtype.
 
 Your mod can now be tested, it will still have a cube icon but we will change that later.
 
 ### Testing Your Mod
 Add your new mod to your local test save and make sure it is above the Simple Store mod.
 
-If you have not already done so, create a Simple Store block with power. If you have an existing store, delete all the contents of the Custom Data. Stop and start the store block and the config will be recreated. 
+If you have not done so, create a Simple Store block with power. If you have an existing store, delete all the contents of the Custom Data. Stop and start the store block and the config will be recreated. 
 
-Under components you should now see your custom prefab listed. 
+Under components, you should now see your custom prefab listed. 
 
