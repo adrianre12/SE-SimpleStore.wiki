@@ -37,13 +37,15 @@ Copy the folders Data and Textures from "Simple Store Prefab" to your mod folder
 
 ![image](https://github.com/adrianre12/SE-SimpleStore/assets/20552436/39fee04d-02a9-41ac-a068-24c94ce5ae4a)
 
-Open the folder Data\Prefabs and you should see the prefab file Ablock.sbc
+Open the folder Data\Prefabs and you should see the prefab file Ablock.sbc and you can delete it.
 
-You now need to find your exported prefab, click on the Windows search box and enter %APPDATA%\SpaceEngineers\Export 
+To find your exported prefab, click on the Windows search box and enter %APPDATA%\SpaceEngineers\Export 
 
 A second Explorer window opens and you will see your prefabs .sbc file. Copy this file to your mods Data\Prefabs folder.
 
-Open your .sbc file, I recommend using [Notepad++](https://notepad-plus-plus.org/) but regular Notepad will do. Look for the line
+Open your .sbc file, I recommend using [Notepad++](https://notepad-plus-plus.org/) but regular Notepad will do. 
+
+Look for the line
 
 ```<Id Type="MyObjectBuilder_PrefabDefinition" Subtype="Ablock" />```
 
@@ -70,6 +72,8 @@ Change the line
 from Ablock to your Subtype.
 
 Your mod can now be tested, it will still have a cube icon but we will change that later.
+
+```Note: You can have multiple prefabs in your mod, in Bluprints.sbc and Components.sbc repeat the Blueprint and Component sections for each prefab```
 
 ### Testing Your Mod
 Add your new mod to your local test save and make sure it is above the Simple Store mod.
