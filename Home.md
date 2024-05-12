@@ -7,3 +7,6 @@ Example: Configured to sell 1000 Ice and buy 50000 ice. Someone sells 50000 ice 
 When Simple Store is run with an empty Custom Data it auto-fills it with all Ores, Ingots, Components, Ammunition, Tools, Weapons, Bottles and Consumable Items. This includes items of these categories from mods. All prices are set at the minimum SE allows. If you use a mod to change prices Simple Store will use those instead.
 
 It can also sell ships and rovers, and it comes pre-configured with a selection of built-in ships but it is easy to add custom ones.
+
+### Construction
+Simple Store cannot be built by normal players, as it requires an un-craftable and un-recoverable (grinds to Scrap) item. It can only be placed using the administrator tools. This is because the store can spawn infinite items which could be exploited. 
