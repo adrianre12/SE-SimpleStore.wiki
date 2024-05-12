@@ -21,3 +21,5 @@ The store will create a buy order for 10000 stone ore at 5 SC each and a sell of
 ### Selling Prefabs
 To sell prefabs (ships, rovers etc) it is necessary to have custom components, these are created with a mod. When bought the components trigger the spawning of the prefab. This is why the prefabs appear under the [Components] section.
 It is only possible to buy prefabs, so only the buy settings have any effect, the sell settings are ignored and should be left at the default values.
+
+**Note: Do not sell prefabs from a store that has a connector. It is possible that the custom component will not be placed into the player's inventory. This will result in the prefab not spawning.**
