@@ -8,7 +8,9 @@ SpawnDistance is the distance that prefabs are spawned in front of the player. W
 
 ### Item Buy/Sell settings
 Items are divided into sections based on their type e.g. [Ore] [Ingot] etc.
-Each item's buy and sell prices and amounts can be set and the format is BuyAmount:BuyPrice,SellAmount:SellPrice
+Each item's buy and sell prices and amounts can be set independently, so it is possible to sell an item and not buy the same item.
+The format is;
+**BuyAmount:BuyPrice,SellAmount:SellPrice**
 If the amount is greater than 0 then the item will appear in the store, it is not possible to have a price of 0 as the game will not accept it.
 
 If there is an error in the item lines format the store block will turn off and the lines will be marked with the suffix "<Error" Correcting the formatting and starting the block will clear the markers.
