@@ -10,15 +10,33 @@ SpawnDistance is the distance that prefabs are spawned in front of the player. W
 Items are divided into sections based on their type e.g. [Ore] [Ingot] etc.
 Each item's buy and sell prices and amounts can be set independently, so it is possible to sell an item and not buy the same item.
 The format is;
+
 **BuyAmount:BuyPrice,SellAmount:SellPrice**
+
 If the amount is greater than 0 then the item will appear in the store, it is not possible to have a price of 0 as the game will not accept it.
 
 If there is an error in the item lines format the store block will turn off and the lines will be marked with the suffix "<Error" Correcting the formatting and starting the block will clear the markers.
+
+To set random amounts, each BuyAmount and SellAmount can be specified as;
+
+**MinAmount<MaxAmount**
 
 Example:
 [Ore]
 Stone=10000:5,100:10
 The store will create a buy order for 10000 stone ore at 5 SC each and a sell offer for 100 stone ore at 10 SC each
+
+If Resell is off, the final amount will be randomly chosen between the MinAmount and MaxAmount including the min and max values.
+It is possible to set a negative MinAmount, values chosen at or below 0 will result in the item not being listed.
+
+```Note: Due to how the store block works, if Resale is on then the amount for sale will be either the last or if it is higher the new random amount. This results in the amount for sale increasing till it reaches the maximum unless they are bought.```
+
+Examples:
+Stone=1<5:10,0:10
+This will buy between 1 and 5 Stone but not sell it
+
+Iron=-4<5:10,0:10
+This will buy between 1 and 5 Iron, but 50% of the time it will not list Iron.
 
 ### Selling Prefabs
 To sell prefabs (ships, rovers etc) it is necessary to have custom components, these are created with a mod. When bought the components trigger the spawning of the prefab. This is why the prefabs appear under the [Components] section.
