@@ -6,6 +6,9 @@ ResellItems enables the auto resell feature where items sold to the store block 
 ### SpawnDistance
 SpawnDistance is the distance that prefabs are spawned in front of the player. When designing your store consider that players may not be looking directly at the store block. Simple Store will try to find a safe place to spawn the prefab, if it is on a planet the spawn point will be above the ground.
 
+### RefreshPeriodMins
+RefreshPeriodMins is the period in minutes that the store contents are refreshed. The default and minimum period is 20 minutes.
+
 ### Item Buy/Sell settings
 Items are divided into sections based on their type e.g. [Ore] [Ingot] etc.
 Each item's buy and sell prices and amounts can be set independently, so it is possible to sell an item and not buy the same item.
