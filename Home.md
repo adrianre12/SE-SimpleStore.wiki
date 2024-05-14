@@ -1,5 +1,5 @@
 Simple Store is a store block with complete control over what is bought and sold via a simple Custom Data configuration.
-Simply set the amounts and prices to buy and sell in the config, turn it on and it will do the rest. Automatically refreshing the store at every restart or every 20 minutes. No need to fill it with items, it creates them itself.
+Simply set the amounts and prices to buy and sell in the config, turn it on and it will do the rest. Automatically refreshing the store at every restart or a configurable period. No need to fill it with items, it creates them itself.
 
 The optional auto resell feature allows the Simple Store to sell items that have been bought.
 Example: Configured to sell 1 Ice and buy 50000 ice. Someone sells 50000 ice and at the next refresh, the store will be selling 50001 ice.
