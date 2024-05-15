@@ -1,5 +1,7 @@
 When a Simple Store block is run with an empty Custom Data field, it will write a default configuration of all the relevant items in the game. The names used are internal and can differ from what the player sees e.g. Thrust is Thruster Component. The prices are calculated using the same method as the game and are the minimum the game will accept for buy offers. Sell orders can be set at any value except 0.
 
+```Note: There is an in-game hardcoded limit of 30 items in the store, If you sell 15 you can only buy 15.```
+
 ```Note: If item names contain [ or ] they will be replaced by { and } in the config as [ and ] are reserved characters in INI configurations. This is only in Simple Store and does not change the in-game names.```
 
 ### ResellItems
