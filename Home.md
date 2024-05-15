@@ -6,6 +6,8 @@ Example: Configured to sell 1 Ice and buy 50000 ice. Someone sells 50000 ice and
 
 When Simple Store is run with an empty Custom Data it auto-fills it with all Ores, Ingots, Components, Ammunition, Tools, Weapons, Bottles and Consumable Items. This includes items of these categories from mods. All prices are set at the minimum SE allows. If you use a mod to change prices Simple Store will use those instead.
 
+Simple Store supports mods that use [ or ] in the item names e.g. Better Stone.
+
 It can also sell ships and rovers, and it comes pre-configured with a selection of built-in ships but it is easy to add custom ones.
 **Note: Do not sell prefabs from a store that has a connector. It is possible that the custom component will not be placed into the player's inventory and this will result in the prefab not spawning.**
 
