@@ -45,6 +45,17 @@ This will buy between 1 and 5 Stone but not sell it
 Iron=-4<5:10,0:10
 This will buy between 1 and 5 Iron, but 50% of the time it will not list Iron.
 
+For greater control of when an item is listed it is possible to add a percentage prefix to the amount field, the formats are;
+
+**Percentage%Ammount**
+
+**Percentage%MinAmount<MaxAmount**
+
+Example:
+Stone=50%1<5:10,20%100:10
+This will buy between 1 and 5 Stone 50% of the time and sell 100 Stone 20% of the time.
+
+
 ### Selling Prefabs
 To sell prefabs (ships, rovers etc) it is necessary to have custom components, these are created with a mod. When bought the components trigger the spawning of the prefab. This is why the prefabs appear under the [Components] section.
 It is only possible to buy prefabs, so only the buy settings have any effect, the sell settings are ignored and should be left at the default values.
