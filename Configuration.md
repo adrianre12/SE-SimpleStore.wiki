@@ -5,7 +5,9 @@ When a Simple Store block is run with an empty Custom Data field, it will write 
 ```Note: If item names contain [ or ] they will be replaced by { and } in the config as [ and ] are reserved characters in INI configurations. This is only in Simple Store and does not change the in-game names.```
 
 ### ResellItems
-ResellItems enables the auto resell feature where items sold to the store block are added to its inventory at the next refresh. 
+**This is deprecated and will be removed in the future, use the Item Auto Resell option instead.**
+
+ResellItems enables the auto resell feature where items sold to the store block are added to its inventory at the next refresh. This setting is kept for backward compatibility.
 
 ### SpawnDistance
 SpawnDistance is the distance that prefabs are spawned in front of the player. When designing your store consider that players may not be looking directly at the store block. Simple Store will try to find a safe place to spawn the prefab, if it is on a planet the spawn point will be above the ground.
@@ -24,25 +26,20 @@ If the amount is greater than 0 then the item will appear in the store, it is no
 
 If there is an error in the item lines format the store block will turn off and the lines will be marked with the suffix "<Error" Correcting the formatting and starting the block will clear the markers.
 
+Example:  
+[Ore]  
+Stone=10000:5,100:10  
+The store will create a buy order for 10000 stone ore at 5 SC each and a sell offer for 100 stone ore at 10 SC each
+
 To set random amounts, each BuyAmount and SellAmount can be specified as;
 
 **MinAmount<MaxAmount**
 
-Example:
-[Ore]
-Stone=10000:5,100:10
-The store will create a buy order for 10000 stone ore at 5 SC each and a sell offer for 100 stone ore at 10 SC each
-
-If Resell is off, the final amount will be randomly chosen between the MinAmount and MaxAmount including the min and max values.
-It is possible to set a negative MinAmount, values chosen at or below 0 will result in the item not being listed.
-
-```Note: Due to how the store block works, if Resale is on then the amount for sale will be either the last or if it is higher the new random amount. This results in the amount for sale increasing till it reaches the maximum unless they are bought.```
-
-Examples:
-Stone=1<5:10,0:10
+Examples:  
+Stone=1<5:10,0:10  
 This will buy between 1 and 5 Stone but not sell it
 
-Iron=-4<5:10,0:10
+Iron=-4<5:10,0:10  
 This will buy between 1 and 5 Iron, but 50% of the time it will not list Iron.
 
 For greater control of when an item is listed it is possible to add a percentage prefix to the amount field, the formats are;
@@ -51,9 +48,22 @@ For greater control of when an item is listed it is possible to add a percentage
 
 **Percentage%MinAmount<MaxAmount**
 
-Example:
-Stone=50%1<5:10,20%100:10
+Example:  
+Stone=50%1<5:10,20%100:10  
 This will buy between 1 and 5 Stone 50% of the time and sell 100 Stone 20% of the time.
+
+
+**Item Auto Resell**
+It is possible to resell items sold to the store using the "A" option in the buy amount. Setting either the BuyAmount or MaxAmount to "A" instructs the store to use the current inventory amount for the buy offer.
+
+Examples:  
+[Ore]  
+Stone=A:5,1000:10  
+The store will create a sell offer for 1000 stone ore at 10 SC each. No buy offer will be created. A player sells 500 stone to the store and at the next refresh, the store will create a buy offer for 500 stone ore. A player buys 500 stone ore, and at the next refresh, a buy offer will not be created.
+
+[Ore]  
+Stone=100<A:5,1000:10  
+The store will create a buy order for 100 stone ore at 5 SC, and a sell offer for 1000 stone ore at 10 SC. A player sells 500 stone to the store and at the next refresh, the store will create a buy offer for 500 stone ore. A player buys 500 stone ore, and at the next refresh, a buy offer for 100 stone ore will be created. 
 
 
 ### Selling Prefabs
