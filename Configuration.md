@@ -39,8 +39,8 @@ Examples:
 Stone=1<5:10,0:10  
 This will buy between 1 and 5 Stone but not sell it
 
-Iron=-4<5:10,0:10  
-This will buy between 1 and 5 Iron, but 50% of the time it will not list Iron.
+Iron=0:10,5<10:10  
+This will sell between 5 and 10 Iron, but 50% of the time it will not list Iron.
 
 For greater control of when an item is listed it is possible to add a percentage prefix to the amount field, the formats are;
 
