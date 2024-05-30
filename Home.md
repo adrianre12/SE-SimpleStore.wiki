@@ -11,5 +11,7 @@ Simple Store supports mods that use [ or ] in the item names e.g. Better Stone.
 It can also sell ships and rovers, and it comes pre-configured with a selection of built-in ships but it is easy to add custom ones.
 **Note: Do not sell prefabs from a store that has a connector. It is possible that the custom component will not be placed into the player's inventory and this will result in the prefab not spawning.**
 
+**Note: Do not use the Admin tab to create offers as these will be removed at the next refresh.**
+
 ### Construction
 Simple Store cannot be built by normal players, as it requires an un-craftable and un-recoverable (grinds to Scrap) item. It can only be placed using the administrator tools. This is because the store can spawn infinite items which could be exploited. 
