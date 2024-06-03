@@ -12,7 +12,7 @@ When a Simple Store block is run with an empty Custom Data field, it will write 
 SpawnDistance is the distance that prefabs are spawned in front of the player. When designing your store consider that players may not be looking directly at the store block. Simple Store will try to find a safe place to spawn the prefab, if it is on a planet the spawn point will be above the ground.
 
 ### RefreshPeriodMins
-RefreshPeriodMins is the period in minutes that the store contents are refreshed. The default and minimum period is 20 minutes.
+RefreshPeriodMins is the period in minutes that the store contents are refreshed. The default and minimum period is 10 minutes.
 
 ### RefineYield
 RefineYield is a multiplier applied to the Auto-Refine amounts
