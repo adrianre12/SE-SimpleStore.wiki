@@ -17,9 +17,11 @@ First, prepare your prefab;
 * Make sure it is named correctly
 * Add inventory items you wish to include.
 * To avoid crashes when spawning, for ships turn on dampeners, thrusters and supply enough fuel/charge so they can fly, and for rovers turn the brakes on.
-* Turn on admin tools and take a blueprint then check the name is correct. [Blueprint information](https://spaceengineers.fandom.com/wiki/Blueprint)
-* With the blueprint selected click copy to clipboard, then press escape to cancel the placement.
+* Turn on admin tools and take a blueprint, then check that the name is correct. [Blueprint information](https://spaceengineers.fandom.com/wiki/Blueprint)
+* With the blueprint selected, click copy to clipboard, then press escape to cancel the placement.
 * Press F11, then click "Export clipboard to file" This will write your prefab to a .sbc file.
+
+Note: You can use Cntl-C and skip taking a blueprint.
 
 ### Create a local mod
 
